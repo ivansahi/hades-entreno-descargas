@@ -1,6 +1,6 @@
 {
-  "version": "1.4.9",
-  "build": 9,
-  "apk": "HadesEntreno-1.4.9.apk",
-  "notas": "Tus entrenos y carreras llegan a Hades con todo el detalle (series, RIR, RPE, respuestas del final) para que te diga cómo lo ve y qué plan sigue."
+  "version": "1.5.11",
+  "build": 11,
+  "apk": "HadesEntreno-1.5.11.apk",
+  "notas": "Se sincroniza sola con Hades: aunque cambie la wifi o la IP del PC (por ejemplo, con el punto de acceso del móvil), la app encuentra a Hades. Si entrenas fuera, se manda sola en cuanto vuelvas a estar en la misma red."
 }
