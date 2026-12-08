@@ -1,6 +1,6 @@
 {
-  "version": "1.5.11",
-  "build": 11,
-  "apk": "HadesEntreno-1.5.11.apk",
-  "notas": "Se sincroniza sola con Hades: aunque cambie la wifi o la IP del PC (por ejemplo, con el punto de acceso del móvil), la app encuentra a Hades. Si entrenas fuera, se manda sola en cuanto vuelvas a estar en la misma red."
+  "version": "1.5.14",
+  "build": 14,
+  "apk": "HadesEntreno-1.5.14.apk",
+  "notas": "Arreglado: la app se cerraba nada más abrirla. Sigue sincronizándose sola con Hades aunque cambie la wifi o la IP del PC."
 }
