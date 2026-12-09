@@ -1,6 +1,6 @@
 {
-  "version": "1.5.14",
-  "build": 14,
-  "apk": "HadesEntreno-1.5.14.apk",
-  "notas": "Arreglado: la app se cerraba nada más abrirla. Sigue sincronizándose sola con Hades aunque cambie la wifi o la IP del PC."
+  "version": "2.0.15",
+  "build": 15,
+  "apk": "HadesEntreno-2.0.15.apk",
+  "notas": "Nueva app iVanNutrición: tu plan de comidas, tus entrenos de cualquier deporte, tu progreso, mensajes y citas con Iván en una sola app, con diseño nuevo. Tus entrenos guardados se conservan."
 }
