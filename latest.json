@@ -1,6 +1,1 @@
-{
-  "version": "2.0.20",
-  "build": 20,
-  "apk": "HadesEntreno-2.0.20.apk",
-  "notas": "Marca cada comida de tu plan (hecha, cambiada o no hecha) y, en el plan Autónomo, tu registro de comidas ya dentro de la app: buscador y escanear plato."
-}
+{"version": "2.0.21", "build": 21, "apk": "HadesEntreno-2.0.21.apk", "notas": "Crea tu cuenta desde la app, cuéntame cómo eres en una charla rápida y activa tu plan. Si ya eres cliente, todo sigue igual."}
