@@ -1,6 +1,6 @@
 {
-  "version": "2.0.16",
-  "build": 16,
-  "apk": "HadesEntreno-2.0.16.apk",
-  "notas": "Videollamadas con Iván desde la app, activar tu cuenta con el enlace de tu correo y más cositas en el diseño."
+  "version": "2.0.18",
+  "build": 18,
+  "apk": "HadesEntreno-2.0.18.apk",
+  "notas": "App nueva en negro y rojo. Historia clínica, lista de la compra, consultas y planes dentro de la app, sin abrir la web."
 }
